@@ -378,10 +378,79 @@ h1,h2,h3,h4{font-family:var(--display);font-weight:600;line-height:1.14;letter-s
   body.nav-open .scrim{opacity:1;pointer-events:auto}
   .split{grid-template-columns:1fr}
 }
+@media (max-width:700px){
+  .topbar .meta{display:none}
+  .brand span{display:none}
+}
 @media (max-width:560px){
   body{font-size:15.5px}
-  .hero{padding:48px 0 40px}
-  .sig-body{gap:8px}
-  .sig-link{width:22px}
-  .chapter{padding:48px 0}
+  .topbar{padding:0 14px;gap:10px}
+  .brand .mark{width:26px;height:26px}
+  .brand b{font-size:14px}
+  .icon-btn{width:34px;height:34px}
+  .icon-btn svg{width:15px;height:15px}
+  .hero{padding:40px 0 32px}
+  .hero h1{font-size:clamp(1.8rem,7vw,2.8rem);margin:16px 0 0}
+  .hero .dek{font-size:1rem;margin:16px 0 0}
+  .hero .cta-row{margin-top:24px}
+  .btn{font-size:13.5px;padding:10px 16px}
+  .signature{margin-top:36px}
+  .sig-body{padding:18px 14px;gap:6px}
+  .sig-node{font-size:11px;padding:7px 10px}
+  .sig-link{width:16px}
+  .chapter{padding:36px 0}
+  .ch-head{margin-bottom:20px}
+  .ch-num{font-size:10.5px}
+  .ch-head h2{font-size:clamp(1.4rem,5vw,1.9rem)}
+  .ch-head .sub{font-size:.95rem}
+  .chapter h3{font-size:1.12rem;margin:30px 0 4px;gap:8px}
+  .chapter h3 .h3n{font-size:.7rem}
+  .chapter h4{font-size:.95rem;margin:20px 0 4px}
+  .chapter p,.lead{font-size:.95rem}
+  .lead{font-size:1.02rem}
+  .tick{font-size:.93rem;gap:6px}
+  .tick li{padding-left:22px}
+  .cards{grid-template-columns:1fr;gap:12px}
+  .card{padding:14px}
+  .card h4{font-size:.95rem}
+  .card p{font-size:.88rem}
+  .pairs{gap:7px}
+  .pair{padding:9px 12px;font-size:12px;gap:10px;flex-wrap:wrap}
+  .pair .to{margin-left:0}
+  .flow{padding:0}
+  .flow-cap{padding:9px 14px;font-size:9.5px}
+  .flow-track{padding:16px 12px}
+  .fnode{font-size:11.5px;padding:8px 12px}
+  .fconn{height:20px;margin:2px 0}
+  .codeframe .cf-top{padding:7px 12px;font-size:9.5px}
+  .codeframe pre{padding:12px 14px;font-size:11.5px;line-height:1.6}
+  .adr{padding:16px 16px;margin:20px 0}
+  .adr h4{font-size:1.04rem}
+  .adr .dec{font-size:.93rem}
+  .note{padding:12px 14px;font-size:.88rem}
+  .split{gap:10px}
+  .split .col{padding:12px 14px}
+  .foot{padding:32px 14px 40px}
+  .foot .wrap{gap:20px}
+  .foot p{font-size:.85rem}
+  .foot .principles{font-size:11px;line-height:1.8}
+  .tags{gap:6px}
+  .tag{font-size:11px;padding:4px 10px}
+  .branch-row{gap:8px}
+}
+@media (max-width:400px){
+  .topbar{padding:0 10px;gap:8px}
+  .brand .mark{width:22px;height:22px;border-radius:6px}
+  .brand b{font-size:13px}
+  .icon-btn{width:30px;height:30px;border-radius:7px}
+  .icon-btn svg{width:13px;height:13px}
+  body{font-size:14.5px}
+  .sig-node{font-size:10px;padding:5px 8px}
+  .sig-link{width:12px}
+  .fnode{font-size:10.5px;padding:6px 10px}
+  .fconn{height:16px}
+  .pair{font-size:11px;padding:7px 10px;gap:7px}
+  .chapter h3{font-size:1.04rem}
+  .adr{padding:12px 12px}
+  .codeframe pre{font-size:10.5px;padding:10px 10px}
 }
